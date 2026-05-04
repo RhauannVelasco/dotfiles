@@ -1,15 +1,11 @@
-# 🍚 RiceJay's Personal Dotfile 🍚
+# dotfiles
 
-My personal dotfile for ricing my cinnamon desktop!
+Minhas configs pessoais.
 
-
-## 📔 Tools
-
-- **👻 Terminal:** Ghostty
-- **🐚 Shell:** zsh
-- **🎵 Audio Visualizer:** cava
-- **🎹 Music Client:** fum
-- **🎧️ Spotify Client:** spicetify
-- **💻️ System Monitor:** btop
-- **🌇 Wallpaper Source:** [walls-catppuccin-mocha](https://github.com/orangci/walls-catppuccin-mocha) 
-
+## Tools
+- **Terminal:** Ghostty
+- **Shell:** zsh + Oh My Zsh + Powerlevel10k
+- **Spotify:** Spicetify + Marketplace
+- **Audio Visualizer:** cava
+- **Music Client:** fum
+- **System Monitor:** btop

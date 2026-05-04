@@ -1,10 +1,21 @@
-theme = catppuccin-mocha
-background-opacity = 0.6
-window-decoration = true
-window-theme = ghostty
-window-titlebar-background = #181825
-window-titlebar-foreground = #cba6f7
-shell-integration = zsh
-shell-integration-features = true
-font-family = FantasqueSansMono Nerd Font
-font-size = 10
+# Fonte
+font-family = JetBrainsMonoNL Nerd Font
+font-size = 13
+
+# Cores (tema escuro)
+theme = Catppuccin Mocha
+
+# Transparência
+background-opacity = 0.8
+background-blur-radius = 20
+
+# Janela
+window-padding-x = 10
+window-padding-y = 10
+
+# Cursor
+cursor-style = bar
+cursor-style-blink = true
+
+background = 0d0d0d
+command = /usr/bin/zsh
